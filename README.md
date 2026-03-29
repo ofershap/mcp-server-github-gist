@@ -29,6 +29,10 @@ AI:  ✅ Created secret gist: https://gist.github.com/abc123
 | `gist_star`    | Star a gist                               |
 | `gist_unstar`  | Unstar a gist                             |
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/ofershap-mcp-server-github-gist).
+
 ## Quick Start
 
 ### With Claude Desktop
